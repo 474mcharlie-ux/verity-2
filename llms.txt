@@ -1,0 +1,18 @@
+# Verity
+
+> Verity is a relationship-intelligence platform built by Sovereign Labs, giving law firm partners a single, evidence-backed view of their clients, the networks around those clients, and the opportunities inside those networks.
+
+## About
+
+- [Homepage](https://verity.sovereignlabs.com/): What Verity is, how it works, and what a partner sees inside the product.
+
+## Product
+
+- Verity is built to answer five questions for a law firm partner: who are our clients, what are they doing, who are they connected to, what's changing, and what should we be paying attention to.
+- It is built on three interlocking pillars: Relationships (mapping the network around every client), Evidence (every claim traced back to a source), and Opportunities (surfacing signals the firm can act on).
+- Verity is currently in private access. Firms can request access via the form on the homepage.
+
+## Legal
+
+- [Privacy Policy](https://verity.sovereignlabs.com/privacy.html)
+- [Terms of Service](https://verity.sovereignlabs.com/terms.html)
